@@ -1,10 +1,11 @@
 # csci201teamproject
 
-## My (Edward Wang) Contributions
+## My (Edward Wang's) Contributions
 - Self-taught React and built the front-end login and sign-up pages with real-time input validation and form handling
 connected to a SQL database.
 - Designed and implemented the web app’s primary CSS layout; team adopted and standardized my visual style
 site-wide.
+- Authored the Login/Signup page and connected user information to SQL backend
 
 ## Deployment Instructions
 
